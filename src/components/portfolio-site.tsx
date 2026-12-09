@@ -1,11 +1,10 @@
 "use client";
-import { FaGithub } from "react-icons/fa";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight,
   Mail, Menu, MessageCircle, MoveUpRight, Code2, Sparkles, X, Download,
-  MapPin, BriefcaseBusiness, GraduationCap, ExternalLink, Terminal,
+  MapPin, BriefcaseBusiness, GraduationCap, ExternalLink, Terminal, Github, Linkedin,
 } from "lucide-react";
 import { useState } from "react";
 import { education, experience, profile, projects, skills } from "@/data/portfolio";
