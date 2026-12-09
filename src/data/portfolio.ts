@@ -3,8 +3,8 @@ export const profile = {
   firstName: "Jesutosin",
   role: "Software Developer",
   location: "Nigeria",
-  email: "YOUR_EMAIL@example.com", // Replace with your professional email.
-  whatsapp: "234XXXXXXXXXX", // Replace with your number, digits only, e.g. 2348012345678.
+  email: "olagunjujesutosin@gmail.com",
+  whatsapp: "2348159089850",
   github: "https://github.com/Cyb3r11",
   linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/",
   resumePath: "", // Add your CV as public/resume.pdf when it is ready.
