@@ -5,9 +5,9 @@ export const profile = {
   location: "Nigeria",
   email: "YOUR_EMAIL@example.com", // Replace with your professional email.
   whatsapp: "234XXXXXXXXXX", // Replace with your number, digits only, e.g. 2348012345678.
-  github: "https://github.com/YOUR_GITHUB_USERNAME",
+  github: "https://github.com/Cyb3r11",
   linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/",
-  resumePath: "/resume.pdf", // Add your CV to the public folder using this filename.
+  resumePath: "", // Add your CV as public/resume.pdf when it is ready.
   availability: "Open to opportunities",
   summary:
     "I build practical digital solutions with a focus on clean interfaces, thoughtful user experiences, and software that solves real problems. I enjoy learning, building, and turning ideas into useful products.",
@@ -35,7 +35,7 @@ export const projects = [
       "A machine-learning application that classifies chest X-ray images into NORMAL and PNEUMONIA categories using Histogram of Oriented Gradients (HOG) features and a Support Vector Machine classifier.",
     stack: ["Python", "OpenCV", "Scikit-learn", "HOG", "Tkinter"],
     result: "SVM model · 97.41% test accuracy",
-    github: "#", // Replace # with the public repository URL when ready.
+    github: "https://github.com/Cyb3r11/Jesutosin-Olagunju",
     demo: "#", // Replace # with a live demo URL, or leave as # to hide the link.
     visual: "xray",
   },
@@ -47,7 +47,7 @@ export const projects = [
       "A responsive personal website designed to present my background, technical skills, selected projects, and contact information in one place.",
     stack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
     result: "Responsive · Deployment-ready",
-    github: "#",
+    github: "https://github.com/Cyb3r11/Olagunju-Jesutosin-portfolio",
     demo: "#",
     visual: "web",
   },
