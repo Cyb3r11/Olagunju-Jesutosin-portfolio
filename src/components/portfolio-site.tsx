@@ -4,8 +4,9 @@ import { motion } from "framer-motion";
 import {
   ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight,
   Mail, Menu, MessageCircle, MoveUpRight, Code2, Sparkles, X, Download,
-  MapPin, BriefcaseBusiness, GraduationCap, ExternalLink, Terminal, Github, Linkedin,
+  MapPin, BriefcaseBusiness, GraduationCap, ExternalLink, Terminal,
 } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useState } from "react";
 import { education, experience, profile, projects, skills } from "@/data/portfolio";
 
@@ -91,7 +92,7 @@ export default function PortfolioSite() {
           <div className={`project-art art-${project.visual}`}>
             {project.visual === "xray" ? <div className="xray-art"><div className="xray-cross">+</div><div className="lung-shape lung-left"/><div className="lung-shape lung-right"/><div className="scan-label">CHEST / XRAY_SCAN</div><div className="scan-corner">AI ANALYSIS</div></div> : project.visual === "web" ? <div className="browser-art"><div className="browser-bar"><i/><i/><i/><span>portfolio.dev</span></div><div className="browser-content"><div className="browser-small"/><div className="browser-big"/><div className="browser-lines"><i/><i/><i/></div><div className="browser-button"/></div></div> : <div className="code-art"><span>01</span><span>function build() &#123;</span><b> &nbsp; solve(problem);</b><span>&#125;</span><Sparkles size={34}/></div>}
           </div>
-          <div className="project-info"><div className="project-overline"><span>{project.number} / {project.category}</span><span className="project-result">{project.result}</span></div><h3>{project.title}</h3><p>{project.description}</p><div className="tag-row">{project.stack.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="project-links">{project.github !== "#" && <a href={project.github} target="_blank" rel="noreferrer">GitHub <Github size={14}/></a>}{project.demo !== "#" && <a href={project.demo} target="_blank" rel="noreferrer">Live preview <ExternalLink size={14}/></a>}{project.github === "#" && project.demo === "#" && <span className="project-link-placeholder">Project links coming soon</span>}</div></div>
+          <div className="project-info"><div className="project-overline"><span>{project.number} / {project.category}</span><span className="project-result">{project.result}</span></div><h3>{project.title}</h3><p>{project.description}</p><div className="tag-row">{project.stack.map((tag) => <span key={tag}>{tag}</span>)}</div><div className="project-links">{project.github !== "#" && <a href={project.github} target="_blank" rel="noreferrer">GitHub <FaGithub size={14}/></a>}{project.demo !== "#" && <a href={project.demo} target="_blank" rel="noreferrer">Live preview <ExternalLink size={14}/></a>}{project.github === "#" && project.demo === "#" && <span className="project-link-placeholder">Project links coming soon</span>}</div></div>
         </motion.article>)}</div>
       </section>
 
@@ -102,7 +103,7 @@ export default function PortfolioSite() {
 
       <section className="contact section-wrap section-pad" id="contact">
         <div className="contact-panel"><div className="contact-glow"/><span className="eyebrow">05 / HAVE A PROJECT IN MIND?</span><h2>Let&apos;s make<br/><span>something</span> happen.</h2><p>I&apos;m open to opportunities, collaborations, and conversations about interesting ideas. Reach out and let&apos;s talk.</p><div className="contact-actions">{emailReady ? <a className="button-primary" href={`mailto:${profile.email}`}>Send me an email <Mail size={16}/></a> : <span className="button-primary button-disabled"><Mail size={16}/> Add your email in portfolio.ts</span>}{whatsappReady && <a className="button-outline" href={`https://wa.me/${profile.whatsapp}`} target="_blank" rel="noreferrer"><MessageCircle size={16}/> WhatsApp</a>}{resumeReady && <a className="button-outline" href={profile.resumePath} download><Download size={16}/> Download CV</a>}</div>
-          <div className="social-links">{githubReady && <a href={profile.github} target="_blank" rel="noreferrer"><Github size={17}/> GitHub <MoveUpRight size={13}/></a>}{linkedinReady && <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <MoveUpRight size={13}/></a>}{emailReady && <a href={`mailto:${profile.email}`}><Mail size={17}/> Email <MoveUpRight size={13}/></a>}</div>
+          <div className="social-links">{githubReady && <a href={profile.github} target="_blank" rel="noreferrer"><FaGithub size={17}/> GitHub <MoveUpRight size={13}/></a>}{linkedinReady && <a href={profile.linkedin} target="_blank" rel="noreferrer"><FaLinkedin size={17}/> LinkedIn <MoveUpRight size={13}/></a>}{emailReady && <a href={`mailto:${profile.email}`}><Mail size={17}/> Email <MoveUpRight size={13}/></a>}</div>
         </div>
       </section>
 
