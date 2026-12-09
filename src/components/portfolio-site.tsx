@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import {
   ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight,
   Mail, Menu, MessageCircle, MoveUpRight, Code2, Sparkles, X, Download,
@@ -10,7 +10,7 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useState } from "react";
 import { education, experience, profile, projects, skills } from "@/data/portfolio";
 
-const reveal = {
+const reveal: Variants = {
   hidden: { opacity: 0, y: 22 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
 };
