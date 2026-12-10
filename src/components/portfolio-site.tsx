@@ -60,7 +60,7 @@ export default function PortfolioSite() {
         </motion.div>
         <motion.div className="hero-visual" initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.15 }}>
           <div className="visual-orbit orbit-a"/><div className="visual-orbit orbit-b"/>
-          <div className="photo-frame"><Image src="/profile-placeholder.svg" alt="Replace this placeholder with your professional portrait" fill priority className="profile-photo" sizes="(max-width: 768px) 80vw, 420px" /></div>
+          <div className="photo-frame"><Image src="/profile.jpg" alt="Jesutosin Olagunju" fill priority className="profile-photo" sizes="(max-width: 768px) 80vw, 420px" /></div>
           <div className="floating-card floating-code"><span className="card-dot"/><span>const mindset = <b>&quot;build&quot;</b>;</span></div>
           <div className="floating-card floating-stack"><Terminal size={15}/><span>Building with purpose</span></div>
           <div className="visual-caption">CREATIVE THINKING <span>×</span> CLEAN CODE</div>
