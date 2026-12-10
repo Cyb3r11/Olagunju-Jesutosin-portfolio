@@ -7,7 +7,7 @@ export const profile = {
   whatsapp: "2348159089850",
   github: "https://github.com/Cyb3r11",
   linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/",
-  resumePath: "", // Set after resume.pdf is uploaded to public/.
+  resumePath: "/resume.pdf",
   availability: "Open to opportunities",
   summary:
     "I build practical digital solutions with a focus on clean interfaces, thoughtful user experiences, and software that solves real problems. I enjoy learning, building, and turning ideas into useful products.",
