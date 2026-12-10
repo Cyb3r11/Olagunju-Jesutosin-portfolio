@@ -6,7 +6,7 @@ export const profile = {
   email: "olagunjujesutosin@gmail.com",
   whatsapp: "2348159089850",
   github: "https://github.com/Cyb3r11",
-  linkedin: "https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/",
+  linkedin: "https://www.linkedin.com/in/olagunju-jesutosin-468809455/",
   resumePath: "/resume.pdf",
   availability: "Open to opportunities",
   summary:
